@@ -2,8 +2,6 @@
 
 AI / LLM engineer. I build LLM systems and measure whether they actually work: retrieval, agents, model serving and small fine-tuned models.
 
-B.E. Computer Science (Artificial Intelligence and Data Science), Muffakham Jah College of Engineering and Technology, 2026.
-
 ## Projects
 
 The three projects below fit together. The gateway serves every model call, ResearchPilot is the application built on it, and rp-judge is a small model trained to take over one step of ResearchPilot's agent.
