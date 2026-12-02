@@ -1,6 +1,6 @@
 # Mohammed Ahsan Tauqeer
 
-AI / LLM engineer based in Hyderabad, India. I build LLM systems and measure whether they actually work: retrieval, agents, model serving and small fine-tuned models.
+AI / LLM engineer. I build LLM systems and measure whether they actually work: retrieval, agents, model serving and small fine-tuned models.
 
 B.E. Computer Science (Artificial Intelligence and Data Science), Muffakham Jah College of Engineering and Technology, 2026.
 
