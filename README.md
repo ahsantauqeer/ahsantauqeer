@@ -2,6 +2,8 @@
 
 AI / LLM engineer. I build LLM systems and measure whether they actually work: retrieval, agents, model serving and small fine-tuned models.
 
+**Portfolio:** [ahsantauqeer.github.io](https://ahsantauqeer.github.io)
+
 ## Projects
 
 The three projects below fit together. The gateway serves every model call, ResearchPilot is the application built on it, and rp-judge is a small model trained to take over one step of ResearchPilot's agent.
